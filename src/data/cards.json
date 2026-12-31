@@ -2,7 +2,7 @@
   "meta": {
     "name": "Token Trunfo: Duelo de Modelos de IA",
     "version": "0.1.0",
-    "note": "36 cartas: 35 modelos de IA do leaderboard do Artificial Analysis (configuração de maior Intelligence Index por modelo, exigindo presença das 5 métricas oficiais) + 1 TRUNFO AGI. 9 grupos × A–D. Coletado de artificialanalysis.ai/leaderboards/models em dez/2026."
+    "note": "35 modelos de IA do leaderboard do Artificial Analysis (atualizado automaticamente via scripts/update_aa_data.py; última verificação 2026-12-31)."
   },
   "attributes": [
     {

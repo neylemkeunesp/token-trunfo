@@ -59,7 +59,7 @@ npm run analyze    # análise estática NxN e simulação de balanceamento
 
 ## Dados, fontes e balanceamento
 
-*Última verificação/atualização automática dos dados do AA: 2026-12-31 (UTC).*
+*Última verificação/atualização automática dos dados do AA: **2026-12-31** (UTC).*
 
 - **Fonte dos dados**: tabela pública de leaderboards de modelos da **Artificial Analysis** (`https://artificialanalysis.ai/leaderboards/models`), extraída em **31/12/2026** diretamente do payload estruturado da página (sem valores inventados para os 35 modelos). Data e versões do benchmark mudam com o tempo — os valores congelados nesta versão são um retrato fiel daquela data.
 - **Balanceamento deste baralho** (`scripts/analyze.py`, 2.000 simulações com 4 jogadores):
