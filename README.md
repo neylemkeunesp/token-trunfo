@@ -50,7 +50,16 @@ npm run build      # gera dist/ estático
 npm run analyze    # análise estática NxN e simulação de balanceamento
 ```
 
+## Atualização automática dos dados
+
+- As 35 **identidades de modelo** são fixas no baralho (para ninguém perder carta no meio da partida), mas as **métricas são atualizadas periodicamente** a partir da tabela do Artificial Analysis.
+- O workflow **Atualizar dados do AA** (`.github/workflows/update-data.yml`) roda automaticamente **toda segunda-feira às 08h de Brasília (11h UTC)** e também aceita execução manual em *Actions → Atualizar dados do AA → Run workflow* (ou localmente com `npm run update:data`).
+- A rotina só faz commit e publica no GitHub Pages se houver mudança nos números **e** todos os testes (`npm test`) passarem. Partidas já em andamento salvas no navegador não são alteradas (elas já guardam as cartas distribuídas).
+- Se a AA alterar o layout do site ou bloquear o acesso da nuvem, o script aborta com segurança sem sobrescrever `cards.json`.
+
 ## Dados, fontes e balanceamento
+
+*Última verificação/atualização automática dos dados do AA: 2026-12-31 (UTC).*
 
 - **Fonte dos dados**: tabela pública de leaderboards de modelos da **Artificial Analysis** (`https://artificialanalysis.ai/leaderboards/models`), extraída em **31/12/2026** diretamente do payload estruturado da página (sem valores inventados para os 35 modelos). Data e versões do benchmark mudam com o tempo — os valores congelados nesta versão são um retrato fiel daquela data.
 - **Balanceamento deste baralho** (`scripts/analyze.py`, 2.000 simulações com 4 jogadores):
