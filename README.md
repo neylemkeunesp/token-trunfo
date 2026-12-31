@@ -1,5 +1,7 @@
 # Token Trunfo: Duelo de Modelos de IA
 
+> 🎮 **Jogar online (GitHub Pages):** https://neylemkeunesp.github.io/token-trunfo/
+
 Jogo de cartas web estilo Super Trunfo (com nome, identidade e regras próprias) sobre **modelos de IA**, usando **métricas oficiais e reais do [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models)**.
 
 Por padrão, **o Jogador 1 é humano (você)** — e **começa a partida** — e os assentos 2 a 4 são **IAs 🤖** que jogam sozinhas. Na montagem da mesa você alterna qualquer assento entre 🤖 IA e 👤 Humano para jogar com amigos e família no modo passa-e-joga (com tela de privacidade e verso de carta quando há mais de um humano).
